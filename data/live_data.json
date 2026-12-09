@@ -50,9 +50,9 @@
       "UTOPIA LAB S.R.L.",
       "Werter GmbH"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=51925911965-76&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=51925911965-76&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 117,
       "since_2025": [
         {
@@ -993,7 +993,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Mueller",
@@ -1088,9 +1088,9 @@
     "people_involved": 5,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=62460931291-40&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=62460931291-40&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 15,
       "since_2025": [
         {
@@ -1215,7 +1215,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Olivares Guerrero",
@@ -1268,9 +1268,9 @@
     "people_involved": 6,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=71175716023-03&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=71175716023-03&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 6,
       "since_2025": [
         {
@@ -1323,7 +1323,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Hansen",
@@ -1376,9 +1376,9 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=124135527355-29&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=124135527355-29&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 1,
       "since_2025": [
         {
@@ -1391,7 +1391,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "2427500988-58": {
@@ -1430,9 +1430,9 @@
       "Savoir EU Advocacy & Legal Consulting",
       "Trade & Access Consulting"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=2427500988-58&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=2427500988-58&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 40,
       "since_2025": [
         {
@@ -1509,19 +1509,19 @@
         },
         {
           "date": "2026-06-16",
-          "member_id": "257104",
-          "member_name": "RAZZA Ruggero",
-          "member_capacity": "Member",
-          "title": "Incontro conoscitivo su tematiche SANT",
-          "procedure_reference": null
-        },
-        {
-          "date": "2026-06-16",
           "member_id": "103246",
           "member_name": "ZIJLSTRA Auke",
           "member_capacity": "Member",
           "title": "Tobacco tax directive",
           "procedure_reference": "2025/0581(CNS)"
+        },
+        {
+          "date": "2026-06-16",
+          "member_id": "257104",
+          "member_name": "RAZZA Ruggero",
+          "member_capacity": "Member",
+          "title": "Incontro conoscitivo su tematiche SANT",
+          "procedure_reference": null
         },
         {
           "date": "2026-06-02",
@@ -1757,7 +1757,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Pelsers",
@@ -1846,13 +1846,13 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=613360243179-87&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=613360243179-87&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "462081624095-48": {
@@ -1880,13 +1880,13 @@
     "people_involved": 3,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=462081624095-48&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=462081624095-48&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "78982871558-95": {
@@ -1914,13 +1914,13 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=78982871558-95&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=78982871558-95&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "189661446368-32": {
@@ -1940,9 +1940,9 @@
     "intermediaries_current_year": [
       "UTOPIA LAB S.R.L."
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=189661446368-32&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=189661446368-32&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 17,
       "since_2025": [
         {
@@ -2083,19 +2083,13 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
-        "surname": "de Benedictis",
-        "first_name": "Ilaria",
-        "start_date": "2025-11-24",
-        "end_date": "2027-11-23"
-      },
-      {
-        "surname": "Mariotti",
-        "first_name": "Stefano",
-        "start_date": "2026-11-23",
-        "end_date": "2027-11-23"
+        "surname": "UTOPIA LAB S.R.L.",
+        "first_name": "25 000 €-49 999 €",
+        "start_date": null,
+        "end_date": null
       }
     ]
   },
@@ -2124,13 +2118,13 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=583622337776-40&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=583622337776-40&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Compensación al transporte de mercancías - Tratado de Funcionamiento de la UE",
@@ -2165,13 +2159,13 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=891734924313-39&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=891734924313-39&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "loyche",
@@ -2198,9 +2192,9 @@
     "intermediaries_current_year": [
       "EUPPORTUNITY (QB, Lda.)"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=701118397425-19&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=701118397425-19&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 1,
       "since_2025": [
         {
@@ -2213,7 +2207,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Rodrigues",
@@ -2254,9 +2248,9 @@
     "people_involved": 4,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=923856024330-39&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=923856024330-39&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 1,
       "since_2025": [
         {
@@ -2269,7 +2263,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "224656024222-52": {
@@ -2297,9 +2291,9 @@
     "people_involved": 7,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=224656024222-52&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=224656024222-52&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 2,
       "since_2025": [
         {
@@ -2320,7 +2314,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "1496873833-97": {
@@ -2354,9 +2348,9 @@
     "people_involved": 3,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=1496873833-97&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=1496873833-97&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 6,
       "since_2025": [
         {
@@ -2409,7 +2403,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Konteas",
@@ -2456,13 +2450,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=30971284469-05&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=30971284469-05&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "0138855852-93": {
@@ -2492,9 +2486,9 @@
     "intermediaries_current_year": [
       "James Ramsay"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=0138855852-93&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=0138855852-93&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 2,
       "since_2025": [
         {
@@ -2515,7 +2509,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "van der Mark",
@@ -2556,13 +2550,13 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=876337940850-36&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=876337940850-36&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Tabaka",
@@ -2600,9 +2594,9 @@
       "Aretera PA UG (haftungsbeschränkt)",
       "UTOPIA LAB S.R.L."
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=92802501097-37&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=92802501097-37&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 24,
       "since_2025": [
         {
@@ -2639,19 +2633,19 @@
         },
         {
           "date": "2026-03-25",
-          "member_id": "23699",
-          "member_name": "KONEČNÁ Kateřina",
-          "member_capacity": "Member",
-          "title": "Tabbacco regulation",
-          "procedure_reference": "2025/2132(INI)"
-        },
-        {
-          "date": "2026-03-25",
           "member_id": "197537",
           "member_name": "VONDRA Alexandr",
           "member_capacity": "Member",
           "title": "Tabaco Control Framework",
           "procedure_reference": null
+        },
+        {
+          "date": "2026-03-25",
+          "member_id": "23699",
+          "member_name": "KONEČNÁ Kateřina",
+          "member_capacity": "Member",
+          "title": "Tabbacco regulation",
+          "procedure_reference": "2025/2132(INI)"
         },
         {
           "date": "2026-02-10",
@@ -2799,7 +2793,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Varakas",
@@ -2834,9 +2828,9 @@
     "people_involved": 6,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=893796741802-11&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=893796741802-11&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 2,
       "since_2025": [
         {
@@ -2857,7 +2851,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "665729842737-11": {
@@ -2885,13 +2879,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=665729842737-11&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=665729842737-11&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "27567784437-46": {
@@ -2919,13 +2913,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=27567784437-46&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=27567784437-46&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "102135939541-25": {
@@ -2955,13 +2949,13 @@
     "intermediaries_current_year": [
       "Mayer Brown Europe-Brussels LLP"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=102135939541-25&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=102135939541-25&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Mayer Brown Europe-Brussels LLP",
@@ -2996,9 +2990,9 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=209043544083-79&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=209043544083-79&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 1,
       "since_2025": [
         {
@@ -3011,7 +3005,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "87594253741-94": {
@@ -3039,13 +3033,13 @@
     "people_involved": 4,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=87594253741-94&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=87594253741-94&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "389796615375-43": {
@@ -3073,13 +3067,13 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=389796615375-43&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=389796615375-43&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "835059415132-95": {
@@ -3107,13 +3101,13 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=835059415132-95&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=835059415132-95&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "775494740511-57": {
@@ -3141,9 +3135,9 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=775494740511-57&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=775494740511-57&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 6,
       "since_2025": [
         {
@@ -3196,7 +3190,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Mehrlein",
@@ -3237,9 +3231,9 @@
     "people_involved": 4,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=78764438624-42&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=78764438624-42&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 5,
       "since_2025": [
         {
@@ -3284,7 +3278,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Marchese",
@@ -3337,9 +3331,9 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=066314042392-60&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=066314042392-60&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 1,
       "since_2025": [
         {
@@ -3352,7 +3346,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "756303940554-19": {
@@ -3380,13 +3374,13 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=756303940554-19&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=756303940554-19&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "56705163713-93": {
@@ -3414,9 +3408,9 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=56705163713-93&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=56705163713-93&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 5,
       "since_2025": [
         {
@@ -3461,7 +3455,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "491937195894-38": {
@@ -3485,13 +3479,13 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=491937195894-38&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=491937195894-38&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "220858648398-48": {
@@ -3509,13 +3503,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=220858648398-48&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=220858648398-48&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "203595432279-89": {
@@ -3543,9 +3537,9 @@
     "people_involved": 1,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=203595432279-89&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=203595432279-89&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 2,
       "since_2025": [
         {
@@ -3566,7 +3560,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "MESLET",
@@ -3601,13 +3595,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=105924642733-12&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=105924642733-12&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "207263897934-45": {
@@ -3627,13 +3621,13 @@
     "intermediaries_current_year": [
       "EPPA SA"
     ],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=207263897934-45&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=207263897934-45&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "680379741539-17": {
@@ -3661,13 +3655,13 @@
     "people_involved": 7,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=680379741539-17&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=680379741539-17&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Next Generation EU",
@@ -3702,13 +3696,13 @@
     "people_involved": 1,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=354946837243-73&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=354946837243-73&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "347372799139-19": {
@@ -3726,13 +3720,13 @@
     "people_involved": 4,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=347372799139-19&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=347372799139-19&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "530382045552-40": {
@@ -3760,13 +3754,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=530382045552-40&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=530382045552-40&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "642478741759-44": {
@@ -3794,13 +3788,13 @@
     "people_involved": 1,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=642478741759-44&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=642478741759-44&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "432272548963-49": {
@@ -3818,9 +3812,9 @@
     "people_involved": 2,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=432272548963-49&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=432272548963-49&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 6,
       "since_2025": [
         {
@@ -3873,7 +3867,7 @@
         }
       ]
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": [
       {
         "surname": "Lundqvist",
@@ -3898,13 +3892,13 @@
     "people_involved": null,
     "nb_intermediaries": null,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=766884047993-79&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=766884047993-79&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "174447099137-38": {
@@ -3922,18 +3916,18 @@
     "people_involved": 2,
     "nb_intermediaries": 0,
     "intermediaries_current_year": [],
-    "lobbyfacts_last_fetched": "2026-12-08T15:18:27.499306+00:00",
+    "lobbyfacts_last_fetched": "2026-12-09T17:43:56.814773+00:00",
     "ep_meetings": {
-      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=174447099137-38&fromDate=01%2F01%2F2025&toDate=08%2F12%2F2026&exportFormat=CSV",
+      "source_url": "https://www.europarl.europa.eu/meps/en/search-meetings?transparencyRegisterIds=174447099137-38&fromDate=01%2F01%2F2025&toDate=09%2F12%2F2026&exportFormat=CSV",
       "since_2025_count": 0,
       "since_2025": []
     },
-    "ep_meetings_last_fetched": "2026-12-08T15:20:41.967782+00:00",
+    "ep_meetings_last_fetched": "2026-12-09T17:46:40.063013+00:00",
     "accredited_persons": []
   },
   "_aggregate": {
     "note": "budget_total = somme des bornes hautes (budget_high) : estimation maximale prudente, pas une moyenne.",
-    "computed_at": "2026-12-08T15:21:37.493880+00:00",
+    "computed_at": "2026-12-09T17:47:41.589019+00:00",
     "nb_organisations": 45,
     "budget_high_total": 14209974,
     "people_involved_total": 125,
@@ -3949,7 +3943,7 @@
       "snus",
       "tabac"
     ],
-    "ec_meetings_keyword_computed_at": "2026-12-08T15:23:22.762410+00:00",
+    "ec_meetings_keyword_computed_at": "2026-12-09T17:49:04.677730+00:00",
     "ec_meetings_outside_our_46_count": 26,
     "ec_meetings_outside_our_46": [
       {
@@ -4161,7 +4155,7 @@
         "host": "David Boublil (Head of Unit)"
       }
     ],
-    "ep_meetings_keyword_total_since_2025": 304,
+    "ep_meetings_keyword_total_since_2025": 305,
     "ep_meetings_keyword_terms": [
       "tobacco",
       "nicotine",
@@ -4171,8 +4165,8 @@
       "snus",
       "tabac"
     ],
-    "ep_meetings_keyword_computed_at": "2026-12-08T15:23:17.823770+00:00",
-    "ep_meetings_outside_our_46_count": 150,
+    "ep_meetings_keyword_computed_at": "2026-12-09T17:49:00.034043+00:00",
+    "ep_meetings_outside_our_46_count": 151,
     "ep_meetings_outside_our_46": [
       {
         "date": "2026-11-25",
@@ -4218,6 +4212,19 @@
         "procedure_reference": null,
         "attendees": [
           "FECIBEL"
+        ],
+        "matched_keywords": [
+          "tobacco"
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "member_name": "KYUCHYUK Ilhan",
+        "title": "Tobacco Product Directive",
+        "procedure_reference": null,
+        "attendees": [
+          "Federations of Tobacco Processors",
+          "Universal Leaf Tobacco Company (ULT)"
         ],
         "matched_keywords": [
           "tobacco"
@@ -6039,6 +6046,7 @@
       "FECIBEL",
       "FRANCE VAPOTAGE",
       "Fair Resource Foundation",
+      "Federations of Tobacco Processors",
       "Fondation Cancer",
       "Forward Global",
       "Frederic Reynaert,Tom Janssens, Philip Morris Benelux",
@@ -6092,6 +6100,7 @@
       "The Swedish Childhood Cancer Fund",
       "Tobacco Europe AISBL",
       "Tobačna Ljubljana - Imperial tobacco limited and imperial brands PLC",
+      "Universal Leaf Tobacco Company (ULT)",
       "Unión de Asociaciones de Estanqueros de España",
       "VSK Tabak",
       "confédération des buralistes",
@@ -6420,7 +6429,7 @@
       }
     ],
     "new_lobbyist_accreditations_count": 38,
-    "new_lobbyist_accreditations_computed_at": "2026-12-08T15:18:27.499306+00:00",
+    "new_lobbyist_accreditations_computed_at": "2026-12-09T17:43:56.814773+00:00",
     "new_tobacco_registrants": [
       {
         "id": "5827029107452-78",
@@ -6936,6 +6945,6 @@
       }
     ],
     "new_tobacco_registrants_count": 64,
-    "new_tobacco_registrants_computed_at": "2026-12-08T15:23:22.901997+00:00"
+    "new_tobacco_registrants_computed_at": "2026-12-09T17:49:04.811848+00:00"
   }
 }
