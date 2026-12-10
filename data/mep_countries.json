@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-09T17:49:00.109353+00:00",
+  "computed_at": "2026-12-10T19:27:26.114630+00:00",
   "meps": {
     "103246": {
       "country_code": "NLD",
@@ -584,6 +584,10 @@
     "28307": {
       "country_code": "PRT",
       "country_name": "Portugal"
+    },
+    "257259": {
+      "country_code": "BGR",
+      "country_name": "Bulgarie"
     }
   }
 }
